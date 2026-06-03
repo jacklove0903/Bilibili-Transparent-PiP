@@ -1,0 +1,62 @@
+/* 注入到 B站播放器控制栏的"透明PiP"按钮样式 */
+
+.btp-pip-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 8px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 12px;
+  font-family: inherit;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+  white-space: nowrap;
+  line-height: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.btp-pip-btn:hover {
+  opacity: 1;
+}
+
+.btp-pip-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  vertical-align: middle;
+  pointer-events: none;
+}
+
+.btp-pip-btn.btp-pip-active {
+  color: #00a1d6;
+  opacity: 1;
+}
+
+/* 视频被移走后的占位符 */
+.btp-pip-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #1a1a1a;
+  color: #999;
+  font-size: 14px;
+  font-family: system-ui, -apple-system, sans-serif;
+  border-radius: 4px;
+}
+
+.btp-pip-placeholder-inner {
+  text-align: center;
+}
+
+.btp-pip-placeholder-icon {
+  font-size: 32px;
+  margin-bottom: 8px;
+  opacity: 0.5;
+}

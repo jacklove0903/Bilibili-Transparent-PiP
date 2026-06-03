@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1 class="popup-title">Bilibili 透明 PiP</h1>
+
+    <div class="status-row">
+      <span class="status-dot" id="status-dot"></span>
+      <span class="status-text" id="status-text">检测中...</span>
+    </div>
+
+    <div class="control-group" id="opacity-group">
+      <label class="control-label" for="opacity-slider">
+        透明度
+        <span class="opacity-value" id="opacity-value">100%</span>
+      </label>
+      <input type="range" id="opacity-slider" min="10" max="100" value="100" step="10">
+    </div>
+
+    <div class="control-group" id="overlay-group">
+      <label class="control-label" for="overlay-switch">
+        无顶栏模式（浮层）
+      </label>
+      <input type="checkbox" id="overlay-switch">
+    </div>
+
+    <div class="hint" id="hint"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
